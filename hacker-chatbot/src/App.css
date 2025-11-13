@@ -1,0 +1,72 @@
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+/* Custom scrollbar */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #000000;
+  border-radius: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #00ff41;
+  border-radius: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #33ff00;
+}
+
+/* Glitch effect on hover for header */
+.text-shadow-glow:hover {
+  animation: glitch 0.3s infinite;
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41;
+  }
+  25% {
+    text-shadow: -2px 0 10px #ff0000, 2px 0 20px #00ff41;
+  }
+  50% {
+    text-shadow: 2px 0 10px #00ff41, -2px 0 20px #0000ff;
+  }
+  75% {
+    text-shadow: -2px 0 10px #0000ff, 2px 0 20px #ff0000;
+  }
+  100% {
+    text-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41;
+  }
+}
+
+/* Pulsing border effect */
+@keyframes border-pulse {
+  0%, 100% {
+    border-color: #00ff41;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
+  }
+  50% {
+    border-color: #33ff00;
+    box-shadow: 0 0 40px rgba(51, 255, 0, 0.8);
+  }
+}
+
+input:focus {
+  animation: border-pulse 2s infinite;
+}
